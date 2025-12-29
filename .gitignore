@@ -1,0 +1,11 @@
+data/
+*.csv
+*.pkl
+*.pt
+*.h5
+*.joblib
+*.zip
+*.tar
+__pycache__/
+.ipynb_checkpoints/
+YieldPrediction/activate*
